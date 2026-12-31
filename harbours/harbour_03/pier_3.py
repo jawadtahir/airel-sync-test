@@ -1,0 +1,38 @@
+"""Made-up pier 3 of harbour 3: boat slots by water depth."""
+
+
+def slot_0(depth: float, hours: list[float]) -> list[float]:
+    """Hours at which slot 0 of pier 3 in harbour 3 has enough water."""
+    needed = depth + 0.90
+    return [hour for hour in hours if hour % 3 < needed]
+
+
+def slot_1(depth: float, hours: list[float]) -> list[float]:
+    """Hours at which slot 1 of pier 3 in harbour 3 has enough water."""
+    needed = depth + 1.23
+    return [hour for hour in hours if hour % 4 < needed]
+
+
+def slot_2(depth: float, hours: list[float]) -> list[float]:
+    """Hours at which slot 2 of pier 3 in harbour 3 has enough water."""
+    needed = depth + 1.57
+    return [hour for hour in hours if hour % 5 < needed]
+
+
+def slot_3(depth: float, hours: list[float]) -> list[float]:
+    """Hours at which slot 3 of pier 3 in harbour 3 has enough water."""
+    needed = depth + 1.90
+    return [hour for hour in hours if hour % 6 < needed]
+
+
+def slot_4(depth: float, hours: list[float]) -> list[float]:
+    """Hours at which slot 4 of pier 3 in harbour 3 has enough water."""
+    needed = depth + 2.23
+    return [hour for hour in hours if hour % 7 < needed]
+
+
+def slot_5(depth: float, hours: list[float]) -> list[float]:
+    """Hours at which slot 5 of pier 3 in harbour 3 has enough water."""
+    needed = depth + 2.57
+    return [hour for hour in hours if hour % 8 < needed]
+
